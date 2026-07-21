@@ -21,7 +21,24 @@
  
     let clickCount = 0;
  
-    // ADD CODE HERE
+    cookieBtn.addEventListener("click", function() {
+      clickCount++;
+      counter.textContent = clickCount;
+ 
+      if (clickCount === 1) {
+        message.textContent = "You baked your first cookie! 🍪";
+      } else if (clickCount === 10) {
+        message.textContent = "10 cookies! You're on a roll!";
+      } else if (clickCount === 25) {
+        message.textContent = "25 cookies! Getting serious now.";
+      } else if (clickCount === 50) {
+        message.textContent = "50 cookies! Cookie enthusiast unlocked.";
+      } else if (clickCount === 100) {
+        message.textContent = "100 cookies! You are a Cookie Master! 👑";
+      } else if (clickCount === 1000 { 
+       message.textContent = "Just close the game already" 
+      }
+    });
   </script>
  
 </body>
